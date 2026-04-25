@@ -46,22 +46,22 @@ namespace TimeAssignmentAPI.Controllers
             return Ok(result);
         }
 
-        //[HttpPost("GetTime")]
-        //public async Task<IActionResult> GetTime(TimeRequest request)
-        //{
-        //    //var data = await _repo.GetTime(request);
-        //    //return Ok(data);
+        [HttpPost("GetTime")]
+        public async Task<IActionResult> GetTime(TimeRequest request)
+        {
+           //var data = await _repo.GetTime(request);
+           //return Ok(data);
 
-        //    try
-        //    {
-        //        var result = await _repo.GetTime(request);
-        //        return Ok(result);
-        //    }
-        //    catch (Exception ex)
-        //    {
-        //        return BadRequest(new { message = ex.Message });
-        //    }
+           try
+           {
+               var result = await _repo.GetTime(request);
+               return Ok(result);
+           }
+           catch (Exception ex)
+           {
+               return BadRequest(new { message = ex.Message });
+           }
 
-        //}
+        }
     }
 }
