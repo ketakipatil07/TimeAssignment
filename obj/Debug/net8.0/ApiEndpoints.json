@@ -1,0 +1,66 @@
+[
+  {
+    "ContainingType": "TimeAssignmentAPI.Controllers.TimeController",
+    "Method": "DecodeList",
+    "RelativePath": "api/Time/DecodeList",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "values",
+        "Type": "System.Collections.Generic.List\u00601[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TimeAssignmentAPI.Controllers.TimeController",
+    "Method": "Encode",
+    "RelativePath": "api/Time/Encode",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "text",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TimeAssignmentAPI.Controllers.TimeController",
+    "Method": "GetTimeA",
+    "RelativePath": "api/Time/GetTimeA",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TimeAssignmentAPI.Domain.TimeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TimeAssignmentAPI.Controllers.TimeController",
+    "Method": "GetTimeB",
+    "RelativePath": "api/Time/GetTimeB",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "TimeAssignmentAPI.Domain.TimeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
